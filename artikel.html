@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas Jobsheet 2</title>
+    <style>
+        /* Gaya dasar untuk body dan html */
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ddd;
+            line-height: 1.65;
+        }
+
+        /* Container utama dengan Flexbox */
+        .container-satu {
+            width: 800px;
+            margin: 50px auto;
+            background-color: #fff;
+            padding: 20px;
+            box-sizing: border-box;
+            display: flex; /* Ini yang membuat elemen menjadi horizontal */
+        }
+
+        /* Item Flex */
+        .kolom-utama {
+            flex: 2; /* Mengambil 2 bagian ruang dari 4 bagian total */
+            order: 2; /* Menempatkan di urutan kedua */
+            padding: 0 20px;
+        }
+
+        .sidebar-satu {
+            flex: 1; /* Mengambil 1 bagian ruang */
+            order: 1; /* Menempatkan di urutan pertama */
+            padding-right: 20px;
+        }
+
+        .sidebar-dua {
+            flex: 1; /* Mengambil 1 bagian ruang */
+            order: 3; /* Menempatkan di urutan ketiga */
+            padding-left: 20px;
+        }
+
+        /* Gaya tambahan */
+        h2, h3 {
+            text-align: center;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: #007bff;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 15px auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container-satu">
+    <div class="sidebar-satu">
+        <h3>Sidebar Satu</h3>
+        <ul>
+            <li><a href="https://github.com/yanuarab/asd_jobsheet15/commit/" target="_blank">GitHub</a></li>
+            <li><a href="https://www.tiktok.com/@noklengs" target="_blank">TikTok</a></li>
+        </ul>
+    </div>
+
+    <div class="kolom-utama">
+        <h2>Judul Artikel</h2>
+        <img src="profil.jpg" alt="Foto Profil">
+        <p>Halo! Nama saya Yanuar Alda Baran. Saya adalah seorang mahasiswa TI yang bersemangat dalam dunia pengembangan web dan pemrograman. Saat ini saya sedang menempuh pendidikan di Polinema. Saya menyukai tantangan dan selalu ingin belajar hal-hal baru, terutama yang berkaitan dengan teknologi terkini. Passion saya dalam coding membuat saya selalu ingin menciptakan solusi yang inovatif dan efisien. Saya percaya bahwa teknologi dapat membawa perubahan positif di dunia.</p>
+        <p>Pengalaman saya mencakup beberapa proyek kecil dalam pengembangan front-end dan back-end, serta pemahaman tentang struktur data dan algoritma.</p>
+    </div>
+
+    <div class="sidebar-dua">
+        <h3>Sidebar Dua</h3>
+        <p>Kerja keras dalam diam, biarkan kesuksesan yang bersuara.</p>
+        <p>Teruslah belajar, karena hidup tak berhenti mengajarkan.</p>
+    </div>
+</div>
+
+</body>
+</html>
